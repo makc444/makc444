@@ -12,4 +12,5 @@
 - Email: noprobdev@outlook.com
 - Telegram: @noprobdev
 
+## Обучения
 RoadMap SystemDesign: https://miro.com/app/live-embed/uXjVEGS4fJk=/?embedMode=view_only_without_ui&moveToViewport=-688%2C236%2C3979%2C1470&embedId=346284304282
