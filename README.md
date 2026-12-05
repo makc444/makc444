@@ -1,16 +1,13 @@
-## Hi there 👋
+# Привет, я Макс 👋
 
-<!--
-**makc444/makc444** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 Обо мне
+Я C#/.NET-разработчик, занимаюсь разработкой highload - приложений.
 
-Here are some ideas to get you started:
+## 🛠 Навыки
+- **Языки:** C#, SQL
+- **Технологии:** REST API, Docker, PostgreSQL, MS SQL, 
+- **Инструменты:** Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Как со мной связаться
+- Email: noprobdev@outlook.com
+- Telegram: [@noprobdev]
