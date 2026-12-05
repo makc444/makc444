@@ -10,4 +10,4 @@
 
 ## 📫 Как со мной связаться
 - Email: noprobdev@outlook.com
-- Telegram: [@noprobdev]
+- Telegram: @noprobdev
