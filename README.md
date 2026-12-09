@@ -5,7 +5,7 @@
 
 ## 🛠 Навыки
 - Языки: C#, SQL
-- Технологии: .NET 6, .NET 8, .NET 10, .NET Framework 4.8, ASP.NET, REST API, gRPS, Redis, ElasticSearch, PostgreSQL, MS SQL, Docker, 
+- Технологии: .NET 6, .NET 8, .NET 10, .NET Framework 4.8, ASP.NET, WCF, REST API, gRPS, Redis, RabbitMQ, ElasticSearch, PostgreSQL, MS SQL, EF Core, ADO.Net, Dapper, xUnit, NUnit, Docker, Kubernetes.
 - Инструменты: Git
 
 ## 📫 Как со мной связаться
